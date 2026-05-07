@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViMu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <h1>ViMu...</h1>
+    </div>
+    <div class="container">
+        <div class="book-container">
+            <h2>EGO Book</h2>
+            <h5>Virat</h5>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Saepe pariatur mollitia voluptatum recusandae repellat! Cupiditate deserunt, itaque magni eos quibusdam incidunt odit sequi in totam aut qui. Minima, quia soluta.</p>
+            <button onclick="dltbook(event)">Delete</button>
+        </div>
+        
+
+
+    </div>
+    <div class="popup-overlay">
+
+    </div>
+    <div class="popup-box">
+        <h2>Add Book</h2>
+        <form>
+            <input type="text " placeholder="Book Title" id="book-title-input">
+            <input type="text" placeholder="Book Authour" id="book-authour-input">
+            <textarea placeholder="Short Description" id="book-description-input"></textarea>
+            <button id="add-book">ADD</button>
+            <button id="cancel-popup">CANCEL</button>
+        </form>
+    </div>
+            <button class="add-btn" id="add-popup-btn">+</button>
+    <script src="script.js"></script>
+</body>
+</html>
